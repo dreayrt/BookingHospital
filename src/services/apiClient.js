@@ -3,6 +3,7 @@ export async function fetchAPI(endpoint, options = {}) {
   try {
     const token = localStorage.getItem("access_token");
     const headers = {
+      "ngrok-skip-browser-warning": "69420",
       ...(options.headers || {}),
     };
     if (token && !headers["Authorization"]) {

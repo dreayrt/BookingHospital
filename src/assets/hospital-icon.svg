@@ -1,0 +1,55 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Background Luxury Gradient -->
+    <linearGradient id="bg_luxury_emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E7490" />
+      <stop offset="45%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#064E3B" />
+    </linearGradient>
+
+    <!-- Metallic Gold Gradient for Borders & Accents -->
+    <linearGradient id="gold_accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+
+    <!-- Glassmorphism Reflection -->
+    <linearGradient id="glass_shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0" />
+    </linearGradient>
+
+    <!-- Shadow for Cross -->
+    <filter id="luxury_glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#047857" flood-opacity="0.6" />
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Outer Rounded Square Icon Base -->
+  <rect x="24" y="24" width="464" height="464" rx="124" fill="url(#bg_luxury_emerald)" />
+  
+  <!-- Outer Gold Border Rim -->
+  <rect x="24" y="24" width="464" height="464" rx="124" stroke="url(#gold_accent)" stroke-width="8" stroke-opacity="0.85" />
+  
+  <!-- Inner Subtle Glass Frame -->
+  <rect x="44" y="44" width="424" height="424" rx="108" fill="url(#glass_shine)" stroke="white" stroke-opacity="0.18" stroke-width="3" />
+
+  <!-- Medical Shield Emblem Background -->
+  <path d="M256 90C180 90 134 116 116 128V248C116 352 236 414 256 426C276 414 396 352 396 248V128C378 116 332 90 256 90Z" 
+        fill="#0F172A" fill-opacity="0.45" stroke="url(#gold_accent)" stroke-width="4" stroke-opacity="0.6" />
+
+  <!-- Center Medical Cross with Glow -->
+  <g filter="url(#luxury_glow)">
+    <path d="M216 150C216 140 224 132 234 132H278C288 132 296 140 296 150V216H362C372 216 380 224 380 234V278C380 288 372 296 362 296H296V362C296 372 288 380 278 380H234C224 380 216 372 216 362V296H150C140 296 132 288 132 278V234C132 224 140 216 150 216H216V150Z" 
+          fill="white" />
+    <!-- Inner Cross Gold Accent Trim -->
+    <path d="M228 162H284V228H350V284H284V350H228V284H162V228H228V162Z" 
+          fill="url(#bg_luxury_emerald)" fill-opacity="0.15" stroke="url(#gold_accent)" stroke-width="3" stroke-opacity="0.5" />
+  </g>
+
+  <!-- VIP Gold Crown / Star Accent at Top Right of Cross -->
+  <circle cx="340" cy="156" r="14" fill="url(#gold_accent)" />
+  <circle cx="340" cy="156" r="6" fill="#047857" />
+</svg>

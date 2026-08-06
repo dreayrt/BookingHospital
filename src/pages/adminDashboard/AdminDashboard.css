@@ -1,0 +1,496 @@
+/* =========================================================
+   ADMIN EXECUTIVE COMMAND CENTER LUXURY STYLES
+   ========================================================= */
+
+.admin-dashboard-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-top: 12px;
+  margin-bottom: 36px;
+}
+
+/* 1. EXECUTIVE COMMAND HERO BANNER */
+.admin-hero-banner {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+  color: #ffffff;
+  padding: 24px 32px;
+  border-radius: 24px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 16px 32px -12px rgba(15, 23, 42, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  position: relative;
+  overflow: hidden;
+}
+
+.admin-hero-banner::before {
+  content: "";
+  position: absolute;
+  top: -80px;
+  right: 120px;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.admin-hero-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.admin-icon-glow-box {
+  width: 76px;
+  height: 76px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(16, 185, 129, 0.35);
+  flex-shrink: 0;
+}
+
+.admin-hero-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.admin-hero-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.admin-live-tag {
+  font-size: 0.72rem;
+  font-weight: 800;
+  background: rgba(16, 185, 129, 0.25);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+  padding: 4px 10px;
+  border-radius: 12px;
+  letter-spacing: 0.05em;
+}
+
+.admin-hero-subtitle {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: 6px;
+}
+
+.admin-period-switcher {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 6px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.period-btn {
+  padding: 8px 16px;
+  border-radius: 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #94a3b8;
+  background: transparent;
+  transition: all var(--transition-bounce);
+}
+
+.period-btn:hover:not(.active) {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.period-btn.active {
+  background: var(--color-primary);
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(16, 185, 129, 0.3);
+}
+
+/* 2. ADMIN EXECUTIVE KPI GRID */
+.admin-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.admin-kpi-card {
+  background: var(--bg-glass-card);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 20px 22px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: all var(--transition-normal);
+}
+
+.admin-kpi-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: rgba(5, 150, 105, 0.3);
+}
+
+.admin-kpi-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.kpi-card-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.kpi-icon-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kpi-icon-badge.emerald {
+  background: rgba(16, 185, 129, 0.12);
+  color: #10b981;
+}
+
+.kpi-icon-badge.sky {
+  background: rgba(2, 132, 199, 0.12);
+  color: #0284c7;
+}
+
+.kpi-icon-badge.amber {
+  background: rgba(245, 158, 11, 0.12);
+  color: #f59e0b;
+}
+
+.kpi-icon-badge.slate {
+  background: rgba(15, 23, 42, 0.12);
+  color: #0f172a;
+}
+
+.kpi-main-val {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-main);
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.kpi-footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  border-top: 1px solid var(--border-color);
+  padding-top: 10px;
+}
+
+.kpi-trend {
+  font-weight: 700;
+  color: #10b981;
+}
+
+.kpi-compare {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* 3. MAIN ADMIN GRID */
+.admin-main-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 20px;
+}
+
+.admin-right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.admin-panel-card {
+  background: var(--bg-glass-card);
+  border: 1px solid var(--border-color);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* DEPARTMENTS CAPACITY LIST */
+.departments-load-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dept-load-item {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: all var(--transition-fast);
+}
+
+.dept-load-item:hover {
+  border-color: #cbd5e1;
+  box-shadow: var(--shadow-sm);
+}
+
+.dept-item-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dept-name {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.dept-head-doctor {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  display: block;
+  margin-top: 2px;
+}
+
+.dept-status-badge {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+.dept-status-badge.critical {
+  background: #fee2e2;
+  color: #ef4444;
+}
+
+.dept-status-badge.warning {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.dept-status-badge.optimal {
+  background: #ecfdf5;
+  color: #059669;
+}
+
+.dept-progress-area {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dept-progress-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.dept-progress-info strong {
+  color: var(--text-main);
+}
+
+.dept-progress-bg {
+  width: 100%;
+  height: 10px;
+  border-radius: 6px;
+  background: #f1f5f9;
+  overflow: hidden;
+}
+
+.dept-progress-fill {
+  height: 100%;
+  border-radius: 6px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dept-progress-fill.critical {
+  background: linear-gradient(90deg, #f87171 0%, #ef4444 100%);
+}
+
+.dept-progress-fill.warning {
+  background: linear-gradient(90deg, #fbbf24 0%, #f59e0b 100%);
+}
+
+.dept-progress-fill.optimal {
+  background: linear-gradient(90deg, #34d399 0%, #10b981 100%);
+}
+
+/* SYSTEM EMERGENCY FEED */
+.admin-alerts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-alert-item {
+  border-radius: 16px;
+  padding: 14px 18px;
+  border-left: 4px solid #94a3b8;
+  background: #f8fafc;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.admin-alert-item.danger {
+  border-left-color: #ef4444;
+  background: #fef2f2;
+}
+
+.admin-alert-item.warning {
+  border-left-color: #f59e0b;
+  background: #fffbeb;
+}
+
+.admin-alert-item.info {
+  border-left-color: #0284c7;
+  background: #f0f9ff;
+}
+
+.alert-item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.alert-item-title {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--text-main);
+}
+
+.admin-alert-item.danger .alert-item-title {
+  color: #b91c1c;
+}
+
+.alert-item-time {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-light);
+  white-space: nowrap;
+}
+
+.alert-item-detail {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* FINANCE BREAKDOWN CARD */
+.finance-breakdown-card {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.finance-breakdown-card .panel-heading {
+  color: #ffffff;
+}
+
+.revenue-streams-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.revenue-stream-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.revenue-stream-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.revenue-label {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.revenue-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.revenue-value {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.revenue-bar-bg {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.revenue-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1280px) {
+  .admin-kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .admin-main-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-hero-banner {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .admin-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}
